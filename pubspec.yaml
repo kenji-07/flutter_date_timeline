@@ -1,7 +1,7 @@
-name: story_box
-description: Display stories just like Whatsapp & Instagram. Can be used inline/inside ListView or Column just like Google News app. Comes with gestures to pause, forward & go to previous page.
+name: date_timeline
+description: A simple and customizable horizontal date picker for Flutter. Supports date selection, styling, and localization.
 version: 0.0.1
-homepage: https://github.com/kenji-07/story_box
+homepage: https://github.com/kenji-07/date_timeline
 
 environment:
   sdk: '>=3.4.0 <4.0.0'
@@ -9,7 +9,5 @@ environment:
 dependencies:
   flutter:
     sdk: flutter
-  flutter_cache_manager: ^3.4.1
-  rxdart: ^0.28.0
-  video_player: ^2.10.0
-  collection: ^1.19.1
+  intl: ^0.20.2
+  ui_squircle: ^0.0.1

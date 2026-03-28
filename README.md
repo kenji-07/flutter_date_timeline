@@ -1,13 +1,13 @@
-# story_box
+# date_timeline
 
-A Flutter package for creating story-style UI (like Instagram / Facebook stories).
+A simple and customizable horizontal date picker for Flutter.
 
 ## Features
 
-- Story view
-- Inline story items
-- Custom duration
-- Gesture navigation
+- Horizontal scrollable date picker
+- Customizable styles (colors, text styles)
+- Supports date selection
+- Localization support
 
 ## Getting started
 
@@ -15,4 +15,4 @@ Add this to your pubspec.yaml:
 
 ```yaml
 dependencies:
-  story_box: ^0.0.1
+  date_timeline: ^0.0.1
