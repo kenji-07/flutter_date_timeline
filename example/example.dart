@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:date_timeline/date_timeline.dart';
+import 'package:flutter_date_timeline/flutter_date_timeline.dart';
 
 void main() => runApp(MyApp());
 

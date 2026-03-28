@@ -1,4 +1,4 @@
-# date_timeline
+# flutter_date_timeline
 
 A simple and customizable horizontal date picker for Flutter.
 
@@ -15,4 +15,4 @@ Add this to your pubspec.yaml:
 
 ```yaml
 dependencies:
-  date_timeline: ^0.0.1
+  flutter_date_timeline: ^0.0.1

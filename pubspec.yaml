@@ -1,7 +1,7 @@
-name: date_timeline
+name: flutter_date_timeline
 description: A simple and customizable horizontal date picker for Flutter. Supports date selection, styling, and localization.
 version: 0.0.1
-homepage: https://github.com/kenji-07/date_timeline
+homepage: https://github.com/kenji-07/flutter_date_timeline
 
 environment:
   sdk: '>=3.4.0 <4.0.0'
